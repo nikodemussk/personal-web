@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-The dev server prints a local URL. The production build uses the GitHub Pages base path `/personal-web/`.
+The dev server prints a local URL. The production build uses base `/` for `https://nikodemus.dev/`.
 
 ## Build
 
@@ -24,6 +24,6 @@ npm run preview
 
 ## Deploy
 
-Pushes to `main` run `.github/workflows/pages.yml` and publish to [https://nikodemussk.github.io/personal-web/](https://nikodemussk.github.io/personal-web/).
+Pushes to `main` run `.github/workflows/pages.yml` and publish to [https://nikodemus.dev/](https://nikodemus.dev/). `public/CNAME` keeps the custom domain.
 
 If Pages is not enabled yet: open **Settings → Pages**, set **Source** to **GitHub Actions**.
